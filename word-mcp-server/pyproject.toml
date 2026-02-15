@@ -1,0 +1,17 @@
+[project]
+name = "word-mcp-server"
+version = "0.2.0"
+description = "MCP Server for Microsoft Word — control Word from any AI agent"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+    "mcp>=1.2.0",
+    "pywin32>=306",
+]
+
+[project.scripts]
+word-mcp = "word_mcp_server.server:main"
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
